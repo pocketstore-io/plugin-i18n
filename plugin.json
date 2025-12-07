@@ -1,0 +1,6 @@
+{
+  "vendor": "pocketstore-io",
+  "name": "i18n",
+  "type": "plugin",
+  "prio": 90
+}
